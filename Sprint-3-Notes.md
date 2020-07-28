@@ -11,3 +11,4 @@
 #### Small things to think about in Future Sprints
 
 * Getting VIM to start on a specific tile rather than default [0,0]
+* Full design of level 1 and level 2
