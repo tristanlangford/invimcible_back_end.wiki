@@ -1,10 +1,13 @@
-Team 'Tiles'
-Coding Achievements
-Added a "Blocked" property to each tile so the front end knows if the Actor should be able to stand on that tile
-Challenges in Feature Implementation
-Small things to think about in Future Sprints
-Team 'Design'
-Coding Achievements
-Increased the array to ensure the size would match the game screen on the front end
-Challenges in Feature Implementation
-Small things to think about in Future Sprints
+### Team 'API'
+
+#### Coding Achievements
+
+* Level 1 and Level 2 now on separate pages
+* Tidied up JSON output
+* Improved test coverage with more tests on output
+* Tests for incorrect page requests
+* Front-end actively working with API
+
+#### Small things to think about in Future Sprints
+
+* Getting VIM to start on a specific tile rather than default [0,0]
